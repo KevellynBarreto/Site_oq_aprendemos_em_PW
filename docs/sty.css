@@ -1,0 +1,50 @@
+
+.wer{
+
+    overflow: hidden;
+position: relative;
+}
+
+.demo{
+    position: absolute;
+    opacity: 0.6;
+    width: 100%;
+    height: auto;
+}
+
+.con{
+position: relative;
+}
+
+h1{
+    text-align: center;
+    font-size: 88px;
+}
+
+h2{
+    font-size: 40px;
+    text-align: center;
+}
+
+.p1{
+    text-align: center;
+}
+
+.btn{
+    width: 120px;
+    height: 30px; 
+    font-size: 15px; 
+    border-radius: 20px;
+   position: relative;
+}
+
+.btn:hover{
+    background-color:gold;
+ 
+}
+
+
+
+
+
+
